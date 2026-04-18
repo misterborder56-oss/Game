@@ -1,0 +1,88 @@
+body {
+  margin: 0;
+  background: radial-gradient(circle at center, #0a0a1a, #000);
+  color: white;
+  font-family: Arial, sans-serif;
+  overflow: hidden;
+}
+
+/* HUD (puntos, vidas, estado) */
+#puntos, #vidas, #estado {
+  margin: 5px;
+  font-size: 18px;
+  text-shadow: 0 0 8px cyan;
+}
+
+/* zona del juego */
+#juego {
+  position: relative;
+  height: 70vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* columna (grid visual tipo arcade) */
+#columna h1 {
+  margin: 3px;
+  font-size: 22px;
+  opacity: 0.3;
+}
+
+/* NAVE */
+#nave {
+  color: #00f7ff;
+  font-size: 28px;
+  text-shadow: 0 0 10px #00f7ff;
+}
+
+/* ENEMIGOS */
+.enemigo {
+  position: absolute;
+  font-size: 26px;
+  color: #ff3b3b;
+  text-shadow: 0 0 10px red;
+  animation: parpadeo 0.3s infinite alternate;
+}
+
+/* BALAS */
+.bala {
+  position: absolute;
+  font-size: 18px;
+  color: #00ff7f;
+  text-shadow: 0 0 8px #00ff7f;
+}
+
+/* BOTONES estilo arcade */
+button {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  border: none;
+  background: #111;
+  color: white;
+  font-size: 22px;
+  box-shadow: 0 0 10px #00f7ff;
+  margin: 5px;
+}
+
+button:active {
+  transform: scale(0.9);
+  box-shadow: 0 0 20px #00f7ff;
+}
+
+/* controles abajo */
+.controles {
+  position: fixed;
+  bottom: 15px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+/* animación enemigo */
+@keyframes parpadeo {
+  from { opacity: 1; }
+  to { opacity: 0.6; }
+}

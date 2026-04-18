@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Juego</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2 id="puntos">Puntos: 0</h2>
+<h2 id="vidas">Vidas: 3</h2>
+<h2 id="estado"></h2>
+
+<div id="juego">
+  <div id="columna">
+    <h1>.</h1>
+    <h1>.</h1>
+    <h1>.</h1>
+    <h1>.</h1>
+    <h1>.</h1>
+    <h1 id="nave">-></h1>
+    <h1>.</h1>
+    <h1>.</h1>
+    <h1>.</h1>
+    <h1>.</h1>
+  </div>
+</div>
+
+<div class="controles">
+  <button onclick="tik()">⬆️</button>
+  <button onclick="tok()">⬇️</button>
+  <button onclick="disparar()">🔫</button>
+</div>
+
+<button onclick="reiniciar()">🔄 Reiniciar</button>
+
+<script src="app.js"></script>
+</body>
+</html>
